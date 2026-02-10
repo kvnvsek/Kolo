@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Animacja koła</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+</head>
+<body>
+
+<script>
+let r = 10;
+let speed = 2;
+
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(255);
+  fill(0);
+  ellipse(width / 2, height / 2, r * 2, r * 2);
+
+  r += speed;
+
+  if (r > width / 2 || r < 10) {
+    speed = -speed;
+  }
+}
+</script>
+
+</body>
+</html>
